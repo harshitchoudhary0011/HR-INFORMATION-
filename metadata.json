@@ -1,0 +1,6 @@
+{
+  "name": "HR Information",
+  "description": "Premium Video/Photo Editing Service and Social Hub with Location Sharing, PhonePe Pay, and Instagram & YouTube support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
